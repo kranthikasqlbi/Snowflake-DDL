@@ -1,4 +1,4 @@
-create table Employees777 (
+create table Employees77 (
     EmployeeID INT PRIMARY KEY,
     FirstName VARCHAR(50),
     LastName VARCHAR(50),
